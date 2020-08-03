@@ -1,4 +1,4 @@
-#Gitcamp wiki
+# Gitcamp wiki
 Welcome to the Gitcamp wiki!
-#Gitcamp Design Documents
+# Gitcamp Design Documents
 
