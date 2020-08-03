@@ -1,0 +1,34 @@
+# Gitcamp
+
+## Features List:
+
+1. #### Hosting on Heroku
+
+2. #### User Authorization
+    - Users will arrive on landing page when not logged in
+    - Users can sign up, log in, log out
+    - Users can use a demo login to try the site
+    - Users must log in to enter site
+    - Users arrive on home page when logged in
+
+3. #### Spots
+    - Users will be able to view a camping "Spot"
+    - Each "Spot" will display the following:
+        - Name of the campground
+        - Nearby landmarks and noteworthy sites
+        - The rating (out of 100%) which is an aggregate score of user reviews.
+        - The Host of the campground
+        - A short description of the campground
+        - Three main criterion of each campground which are:
+            - Lodging provided
+            - Essentials
+            - Amenities
+        - The option to send the Host a message if you have questions about the "Spot"
+        - List of Activities offered on the Host's property or nearby
+        - The regional terrain
+        - The "vibe" at the "Spot" which are the following:
+            - Elevation 
+            - Today's weather
+            - Time to reach destination, "as the crow flies..."
+        - Photos of the site
+        - Display of most recent User reviews of the "Spot"
