@@ -9,4 +9,7 @@
 ![location-page-4](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-4.jpg)
 ![location-page-5](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-5.jpg)
 
-
+#### "Spot" details:
+![location-details-1](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-1.jpg)
+![location-details-2](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-2.jpg)
+![location-details-3](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-3.jpg)
