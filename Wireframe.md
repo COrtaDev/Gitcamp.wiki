@@ -5,3 +5,8 @@
 #### "Spot" page:
 ![location-page-1](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-1.jpg)
 ![location-page-2](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-2.jpg)
+![location-page-3](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-3.jpg)
+![location-page-4](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-4.jpg)
+![location-page-5](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-5.jpg)
+
+
