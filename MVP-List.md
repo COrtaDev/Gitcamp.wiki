@@ -48,7 +48,7 @@
         - Photo 
         - Facebook profile integration
         - Contact info
-        - 
-        - 
-        - 
-        - 
+        - Bio
+        - Personal URL
+        - Instagram handle
+        - Twitter handle
