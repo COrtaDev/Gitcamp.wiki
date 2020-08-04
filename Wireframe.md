@@ -1,6 +1,7 @@
 ### Gitcamp.com
 #### Home:
 ![Home](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Home-1.jpg)
+
 #### "Spot" page:
 ![location-page-1](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-1.jpg)
 ![location-page-2](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Page-2.jpg)
