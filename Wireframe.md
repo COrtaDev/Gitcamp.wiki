@@ -17,3 +17,9 @@
 ![location-details-1](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-1.jpg)
 ![location-details-2](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-2.jpg)
 ![location-details-3](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Location-Details-3.jpg)
+
+#### Booking component:
+![booking-1](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Booking-1.jpg)
+![booking-2](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Booking-2.jpg)
+![booking-3](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Booking-3.jpg)
+![booking-4](https://github.com/COrtaDev/Gitcamp/blob/master/wireframe-assests/Booking-4.jpg)
