@@ -20,15 +20,20 @@
         - The Host of the campground
         - A short description of the campground
         - Three main criterion of each campground which are:
-            - Lodging provided
-            - Essentials
-            - Amenities
+            1. Lodging provided
+            2. Essentials
+            3. Amenities
         - The option to send the Host a message if you have questions about the "Spot"
         - List of Activities offered on the Host's property or nearby
         - The regional terrain
         - The "vibe" at the "Spot" which are the following:
-            - Elevation 
-            - Today's weather
-            - Time to reach destination, "as the crow flies..."
+            1. Elevation 
+            2. Today's weather
+            3. Time to reach destination, "as the crow flies..."
         - Photos of the site
         - Display of most recent User reviews of the "Spot"
+4. #### Search
+    - Users can search for campgrounds by the following:
+        1. Name
+        2. State
+        3. Proximity to major US/Can cities
