@@ -23,7 +23,6 @@
             1. Lodging provided
             2. Essentials
             3. Amenities
-        - The option to send the Host a message if you have questions about the "Spot"
         - List of Activities offered on the Host's property or nearby
         - The regional terrain
         - The "vibe" at the "Spot" which are the following:
@@ -37,3 +36,19 @@
         1. Name
         2. State
         3. Proximity to major US/Can cities
+5. #### Reviews
+    - Users will be able to post reviews to the site.
+    - Reviews will display on each spot and on the User profile.
+
+## Bonus
+1. #### Messaging 
+    - The option to send the Host a message if you have questions about the "Spot"
+2. #### User/Host Profiles
+    - The User will have a customization profile with: 
+        - Photo 
+        - Facebook profile integration
+        - Contact info
+        - 
+        - 
+        - 
+        - 
